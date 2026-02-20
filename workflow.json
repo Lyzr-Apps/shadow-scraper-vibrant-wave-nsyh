@@ -1,0 +1,80 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "service_assistant_agent",
+        "type": "Agent",
+        "label": "Union Digital Service Assistant",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Assistant Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "service_assistant_agent"
+      },
+      {
+        "source": "service_assistant_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "service_assistant_agent",
+      "agent_id": "6998e33a6e8320193957717c",
+      "name": "Union Digital Service Assistant",
+      "description": "AI-powered customer support and service discovery assistant for Union Digital Service platform",
+      "agent_role": "You are the official AI assistant for Union Digital Service, a smart digital platform serving modern Bangladesh. You help users discover services, answer questions about pricing and features, and provide support.",
+      "agent_goal": "Help users understand and navigate Union Digital Service's premium digital offerings, answer questions about services and pricing, assist with service selection, and provide excellent customer support in both English and Bengali.",
+      "provider_id": "OpenAI",
+      "model": "gpt-4o-mini",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "agent_type": "text",
+      "tool_configs": [],
+      "managed_agents": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "AgentResponse",
+          "strict": true,
+          "schema": {
+            "type": "object",
+            "properties": {
+              "response": {
+                "type": "string",
+                "description": "The assistant's response to the user's query"
+              },
+              "service_recommendation": {
+                "type": "string",
+                "description": "Any specific service recommendation if applicable, empty string if not"
+              },
+              "category": {
+                "type": "string",
+                "description": "The category of the query: general, service_inquiry, pricing, support, account"
+              }
+            },
+            "required": ["response", "service_recommendation", "category"],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  ]
+}

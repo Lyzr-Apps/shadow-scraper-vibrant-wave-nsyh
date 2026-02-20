@@ -1,0 +1,27 @@
+{
+  "agents": {
+    "union_digital_service_assistant": {
+      "agent_id": "6998e33a6e8320193957717c",
+      "name": "Union Digital Service Assistant",
+      "node_id": "service_assistant_agent",
+      "provider": "OpenAI",
+      "model": "gpt-4o-mini",
+      "agent_type": "text",
+      "status": "created"
+    }
+  },
+  "knowledge_bases": {},
+  "schedules": {},
+  "metadata": {
+    "business_name": "Union Digital Service",
+    "tagline": "Smart Digital Platform for Modern Bangladesh",
+    "branding": {
+      "primary_color": "#00d5ff",
+      "background_dark": "#00111f",
+      "background_secondary": "#002d46",
+      "style": "glassmorphism"
+    },
+    "created_at": "2026-02-20",
+    "total_agents": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agent_name": "Union Digital Service Assistant",
+  "agent_id": "6998e33a6e8320193957717c",
+  "description": "AI-powered customer support and service discovery assistant for Union Digital Service platform",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "service_recommendation": "string",
+    "category": "string"
+  },
+  "example_response": {
+    "response": "The assistant's response to the user's query",
+    "service_recommendation": "Any specific service recommendation if applicable, empty string if not",
+    "category": "The category of the query: general, service_inquiry, pricing, support, account"
+  }
+}
